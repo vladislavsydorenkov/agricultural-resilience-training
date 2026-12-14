@@ -264,6 +264,7 @@ html{overflow-x:hidden;max-width:100%}
 body{overflow-x:clip;max-width:100%;position:relative}
 .hero{overflow-x:clip;overflow-y:visible}
 @media(max-width:680px){.hero:before{width:300px;height:300px}.hero:after{width:260px;height:260px}}
+.footer .footer-contact{grid-column:1/-1;display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-top:20px;border-top:1px solid rgba(16,62,49,.15)}.footer-contact span{font-size:15px;opacity:.85}.footer-contact a{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:100px;background:#103e31;color:#fffaf0;font-weight:700;font-size:14px;text-decoration:none;overflow-wrap:anywhere}.footer-contact a:hover{background:#1b5a47}
 </style>
 </head>
 <body>
@@ -329,7 +330,7 @@ body{overflow-x:clip;max-width:100%;position:relative}
 </section>
 </main>
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-box"><button class="close" id="close" aria-label="Закрити">×</button><div class="modal-label">Реєстрація на тренінг</div><h2 id="modalTitle">Ваш вибір</h2><div class="selected" id="selected"></div><p>Після натискання відкриється форма реєстрації Google. Обраний тренінг показано вище, щоб ви могли легко вказати його у формі.</p><a class="go" id="go" href="#" target="_blank" rel="noopener">Перейти до реєстрації →</a><p class="setup">Форма реєстрації відкриється в новій вкладці.</p></div></div>
-<footer class="footer"><strong><img src="logo-transparent.svg" alt="" width="42" height="42"> Agricultural Innovation Centre · Ukraine</strong><span class="footer-support">Діяльність Аграрного інноваційного центру здійснюється Інститутом Тоні Блера в Україні за фінансової підтримки Minderoo Foundation та спрямована на реалізацію цілей Стратегії розвитку сільського господарства та сільських територій України до 2030 року.</span></footer>
+<footer class="footer"><strong><img src="logo-transparent.svg" alt="" width="42" height="42"> Agricultural Innovation Centre · Ukraine</strong><span class="footer-support">Діяльність Аграрного інноваційного центру здійснюється Інститутом Тоні Блера в Україні за фінансової підтримки Minderoo Foundation та спрямована на реалізацію цілей Стратегії розвитку сільського господарства та сільських територій України до 2030 року.</span><div class="footer-contact"><span>Якщо у вас є пропозиції, ідеї чи запитання, пишіть нам:</span><a href="mailto:agriinnovation.ua@gmail.com">agriinnovation.ua@gmail.com</a></div></footer>
 <script>
 (()=>{
 const GOOGLE_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSdAVjFRlQ8JA7FgM9n8Jhijz8VhJeSxZLvOhEXlzQ1a25NpLQ/viewform";
