@@ -16,10 +16,8 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#0F3B36">
-<title>Аграрний інноваційний центр | Agricultural Innovation Centre</title>
-<meta name="description" content="Практичні тренінги для українських фермерів з біопрепаратів, біочару, мінімального обробітку та відновлення ґрунтів після бойових дій.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<title>Аграрний інноваційний центр | Польові дослідження для фермерів</title>
+<meta name="description" content="Польові дослідження, практичні тренінги та посібник для українських фермерів: мінімальний обробіток ґрунту, біопрепарати, біовугілля, відновлення земель.">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#111;--paper:#f4f4ef;--white:#fff;--lime:#c8ff58;--mint:#c9f0dc;--peach:#ffd4b8;--lav:#d9d0ff;--sky:#ccecff;--orange:#ff9d2e;--green:#0b3b2d;--muted:#666;--line:#c8c8c1}
@@ -246,8 +244,7 @@ html{scrollbar-color:#103e31 #f5f0e5}
 .card .hype-stat{font-size:clamp(25px,2.05vw,34px);line-height:1.12;letter-spacing:-.045em;overflow-wrap:anywhere;word-break:normal;hyphens:auto;max-width:100%}
 .card .hype-copy{overflow-wrap:break-word;max-width:100%}
 @media(max-width:680px){.card .hype-stat{font-size:clamp(26px,7vw,36px)}}
-</style>
-<style>
+</style><style>
 /* Footer: balanced attribution block, aligned closer to the centre */
 .footer{display:grid;grid-template-columns:minmax(280px,1.1fr) minmax(340px,1fr);align-items:center;column-gap:clamp(24px,4vw,72px)}
 .footer .footer-support{display:block;justify-self:start;max-width:650px;font-size:clamp(13px,1vw,15px);line-height:1.65;text-align:left;overflow-wrap:break-word}
@@ -266,60 +263,482 @@ body{overflow-x:clip;max-width:100%;position:relative}
 @media(max-width:680px){.hero:before{width:300px;height:300px}.hero:after{width:260px;height:260px}}
 .footer .footer-contact{grid-column:1/-1;display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-top:20px;border-top:1px solid rgba(16,62,49,.15)}.footer-contact span{font-size:15px;opacity:.85}.footer-contact a{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:100px;background:#103e31;color:#fffaf0;font-weight:700;font-size:14px;text-decoration:none;overflow-wrap:anywhere}.footer-contact a:hover{background:#1b5a47}
 </style>
+<style>
+/* ===== landing-page layout, using only the training page's colours, type and shapes ===== */
+html{scroll-padding-top:100px}
+.topbar .navlinks{white-space:nowrap}
+.lp-hero .hero-bottom{margin-top:40px}
+.wrap{max-width:1540px;margin:auto;padding:0 clamp(20px,4vw,64px)}
+.sec{padding:96px 0 0}
+.sec h2,.aicfl h2,.aicfl .aicfl-cmp h3{font-family:'Manrope',Arial,sans-serif;font-weight:700;letter-spacing:-.06em;line-height:1.08;text-wrap:balance}
+.sec h2{font-size:clamp(38px,5.4vw,82px);margin:0}
+.head{display:grid;grid-template-columns:1.1fr .75fr;gap:56px;align-items:end;margin-bottom:40px}
+.head p{margin:0;font-size:18px;line-height:1.55;font-weight:500;max-width:590px}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.tile{background:#d3e4d4;border-radius:28px;padding:26px;min-height:250px;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.tile:nth-child(2){background:#f2d8b7}.tile:nth-child(3){background:#fffaf0}.tile:nth-child(4){background:#dce8d9}
+.tile:hover{transform:translateY(-6px);box-shadow:0 26px 44px -26px rgba(16,62,49,.6)}
+.tile b{align-self:flex-start;background:#edb34f;color:#103e31;border-radius:100px;padding:6px 12px;font-size:14px;font-weight:800}
+.tile h3{margin:auto 0 12px;padding-top:40px;font-size:clamp(22px,1.9vw,29px);line-height:1.13;letter-spacing:-.047em}
+.tile p{margin:0;font-size:15px;line-height:1.55;font-weight:500}
+
+.res{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.box{background:#fffaf0;border-radius:28px;padding:clamp(22px,2.4vw,34px);box-shadow:0 18px 40px -22px rgba(16,62,49,.45);min-width:0;grid-column:span 2}
+.box.half{grid-column:span 3}.box.full{grid-column:1/-1}
+.box.gold{background:#efca79}.box.mint{background:#d0e4d4}.box.peach{background:#f2d9b7}.box.sage{background:#dce8d9}
+.big{display:block;font-size:clamp(46px,5.2vw,82px);line-height:1;font-weight:800;letter-spacing:-.065em;color:#103e31;margin-bottom:18px}
+.big small{font-size:.32em;letter-spacing:-.02em;margin-left:.3em}
+.box h3{margin:0 0 10px;font-size:22px;line-height:1.22;letter-spacing:-.035em}
+.box p{margin:0;font-size:14.5px;line-height:1.55;font-weight:500}
+.bars{margin-top:24px;display:grid;gap:12px}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;font-size:13px;font-weight:700}
+.bar i{grid-column:1/-1;display:block;height:18px;border-radius:100px;background:rgba(255,250,240,.75);overflow:hidden}
+.bar i:after{content:'';display:block;height:100%;width:var(--w);border-radius:100px;background:#e8a93e}
+.bar.win i:after{background:#103e31}
+.box:not(.gold):not(.mint):not(.peach):not(.sage) .bar i{background:#dce8d9}
+.note{margin-top:18px!important;padding-top:14px;border-top:1px solid rgba(16,62,49,.2);font-size:13px!important}
+.split{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+.split div{border-radius:20px;background:#f5f0e5;padding:16px}
+.split div:nth-child(1){background:#d3e4d4}.split div:nth-child(2){background:#f2d8b7}.split div:nth-child(3){background:#dce8d9}
+.split strong{display:block;font-size:clamp(22px,2.2vw,32px);letter-spacing:-.05em;font-weight:800}
+.split span{display:block;font-size:13px;line-height:1.45;font-weight:500;margin-top:4px}
+
+.films{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:260px 260px;gap:16px}
+.film{position:relative;overflow:hidden;border-radius:36px;background:#d3e4d4;margin:0;box-shadow:0 18px 40px -22px rgba(16,62,49,.45)}
+.film:first-child{grid-row:1/3}
+.film video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.film figcaption{position:absolute;left:18px;bottom:16px;background:#fffaf0;border-radius:100px;padding:9px 14px;font-size:12px;font-weight:700}
+
+.climate{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:center;background:#dce8d9;border-radius:44px;padding:clamp(22px,4vw,56px)}
+.climate h2{font-size:clamp(32px,3.4vw,52px)}
+.climate p{font-size:16px;line-height:1.6;font-weight:500}
+.screen{position:relative;border-radius:28px;overflow:hidden;background:#103e31;aspect-ratio:16/9}
+.screen video{width:100%;height:100%;object-fit:contain;display:block}
+.sound{position:absolute;right:14px;bottom:14px;border:0;border-radius:100px;background:#fffaf0;color:#103e31;font-weight:800;font-size:13px;padding:11px 16px;cursor:pointer}
+
+.guide-band.solo{border-radius:36px}
+.lp-how{margin-top:96px}
+.lp-how .how-inner>p{max-width:680px;margin:-34px 0 36px;font-size:18px;line-height:1.55;color:#dce9e3}
+.lp-how .primary-cta{margin-top:36px}
+.lp-end{padding-bottom:0}
+
+/* trial diagram: a green inset block like the "how" section */
+.aicfl{margin:96px clamp(12px,2vw,28px) 0;border-radius:44px}
+.aicfl h2{font-size:clamp(36px,5vw,76px)!important;max-width:1000px}
+.aicfl .aicfl-eyebrow{display:inline-block;background:#edb34f;color:#103e31;border-radius:100px;padding:7px 14px;font-weight:800;letter-spacing:.09em}
+.aicfl .aicfl-lede{color:#dce9e3}
+
+@media(max-width:1150px){.topbar .navlinks a:not(.menu-pill){display:none}}
+@media(max-width:1000px){.head,.climate{grid-template-columns:1fr;gap:22px}.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.box,.box.half{grid-column:span 6}.films{grid-template-columns:1fr 1fr;grid-template-rows:380px 220px}.film:first-child{grid-column:1/-1;grid-row:auto}}
+@media(max-width:680px){
+ .sec{padding-top:64px}.lp-how{margin-top:64px;padding:52px 20px}
+ .lp-how h2{margin-bottom:44px}
+ .aicfl{margin:64px 8px 0;border-radius:30px}
+ .tiles,.split{grid-template-columns:1fr}.tile{min-height:0}.tile h3{padding-top:28px}
+ .films{grid-template-columns:1fr;grid-template-rows:none}.film,.film:first-child{grid-column:auto;height:240px;border-radius:28px}
+ .climate{border-radius:30px;padding:22px}.screen{border-radius:20px}
+ .topbar .navlinks a.menu-pill{display:inline-block;padding:10px 13px;font-size:12px}
+ .logo small{display:none}
+}
+@media(prefers-reduced-motion:reduce){.tile{transition:none}.tile:hover{transform:none}}
+.marquee,main{position:relative;z-index:1}
+body .aicfl h2,body .aicfl .aicfl-cmp h3{font-weight:700;letter-spacing:-.06em}
+.footer .tbi{grid-column:1/-1;justify-self:start;background:#103e31;border-radius:20px;padding:14px 18px}.footer .tbi img{display:block;width:150px;height:auto}
+</style>
 </head>
 <body>
 <header class="topbar">
-  <a class="logo" href="#top" aria-label="Аграрний інноваційний центр, на початок"><img src="logo-transparent.svg" alt="" width="52" height="52"><span>Аграрний інноваційний центр<small>Навчальна програма · Україна</small></span></a>
-  <nav class="navlinks"><a href="#trainings">Тренінги</a><a href="#evidence">Результати</a><a class="menu-pill" href="/pro-proiekt/">Про проєкт ↗</a></nav>
+  <a class="logo" href="#top" aria-label="Аграрний інноваційний центр, на початок"><img src="logo-transparent.svg" alt="" width="52" height="52"><span>Аграрний інноваційний центр<small>Наука для фермерів · Україна</small></span></a>
+  <nav class="navlinks"><a href="#aicfl">Досліди</a><a href="#evidence">Результати</a><a href="#economics">Економіка</a><a href="#guide">Посібник</a><a class="menu-pill" href="pro-proiekt/">Тренінги ↗</a></nav>
 </header>
-<section class="hero" id="top">
+<section class="hero lp-hero" id="top">
  <div class="hero-inner">
-  <div class="kicker">АГРАРНИЙ ІННОВАЦІЙНИЙ ЦЕНТР / 2026–2027</div>
-  <h1>Практичні тренінги<br><span class="accent">для українських фермерів</span></h1>
+  <div class="kicker">АГРАРНИЙ ІННОВАЦІЙНИЙ ЦЕНТР · УКРАЇНА</div>
+  <h1>Землеробство під час війни:<br><span class="accent">нові рішення, перевірені в полі</span></h1>
   <div class="hero-bottom">
-   <p class="hero-copy">Показуємо, як застосовувати результати польових досліджень у господарстві. Оберіть тему, формат і регіон та зареєструйтеся на зручну сесію.</p>
-   <div class="hero-stat"><strong>20</strong><span>практичних сесій з УкрНДІПВТ ім. Л. Погорілого та Миколаївським національним аграрним університетом</span></div>
+   <p class="hero-copy">Ми повертаємо прикладну науку на поля. Випробовуємо технології в українських умовах, пояснюємо результати простою мовою та допомагаємо фермерам застосувати їх у власному господарстві.</p>
   </div>
-  <div class="hero-actions"><a class="primary-cta" href="#trainings">Обрати тренінг <span>↗</span></a><a class="secondary-cta" href="#evidence">Побачити результати <span>↗</span></a></div>
+  <div class="hero-actions"><a class="primary-cta" href="pro-proiekt/">Тренінги для фермерів <span>↗</span></a><a class="secondary-cta" href="#evidence">Переглянути результати <span>↓</span></a></div>
  </div>
 </section>
-<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Пальне на гектар: 89,0 → 41,2 л/га з вітчизняним Mini-till</span><span>Різниця у врожаї пшениці — лише 60 кг/га, а економія — 3 824 грн/га</span><span>+3 404 грн чистого ефекту з гектара від Mini-till</span><span>Біопрепарати окупаються вже від +0,10 т/га пшениці. У досліді приріст — 0,21–0,39 т/га</span><span>Біопрепарати: 673 грн/га — і 100% окупність на всіх варіантах досліду</span><span>Біочар: 3–4 тижні ферментації перед внесенням — і пориста структура готова</span><span>Біочар: запас продуктивної вологи 20,9 → 26,4 мм у шарі 0–40 см</span><span>Щільність ґрунту після відновлення: 1,31 → 1,23 г/см³ (контроль — 1,36)</span><span>Випробування 2026: на Київщині за січень–серпень випало лише 66% норми опадів</span><span>Тестуйте нову практику на 5–10% площі господарства</span><span>Пальне на гектар: 89,0 → 41,2 л/га з вітчизняним Mini-till</span><span>Різниця у врожаї пшениці — лише 60 кг/га, а економія — 3 824 грн/га</span><span>+3 404 грн чистого ефекту з гектара від Mini-till</span><span>Біопрепарати окупаються вже від +0,10 т/га пшениці. У досліді приріст — 0,21–0,39 т/га</span><span>Біопрепарати: 673 грн/га — і 100% окупність на всіх варіантах досліду</span><span>Біочар: 3–4 тижні ферментації перед внесенням — і пориста структура готова</span><span>Біочар: запас продуктивної вологи 20,9 → 26,4 мм у шарі 0–40 см</span><span>Щільність ґрунту після відновлення: 1,31 → 1,23 г/см³ (контроль — 1,36)</span><span>Випробування 2026: на Київщині за січень–серпень випало лише 66% норми опадів</span><span>Тестуйте нову практику на 5–10% площі господарства</span></div></div>
+<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Пального на гектар: 41,2 л замість 89,0 л з вітчизняним Mini-till</span><span>Економія на ярій пшениці — 3 824 грн/га</span><span>Продуктивної вологи з біовугіллям — на 26,3% більше</span><span>Ячмінь із біовугіллям: 5,21 т/га проти 4,83 т/га на контролі</span><span>Миколаївщина: вологість ґрунту 15,8% проти 11,4% на контролі</span><span>Пального на гектар: 41,2 л замість 89,0 л з вітчизняним Mini-till</span><span>Економія на ярій пшениці — 3 824 грн/га</span><span>Продуктивної вологи з біовугіллям — на 26,3% більше</span><span>Ячмінь із біовугіллям: 5,21 т/га проти 4,83 т/га на контролі</span><span>Миколаївщина: вологість ґрунту 15,8% проти 11,4% на контролі</span></div></div>
 <main>
-<section class="catalog" id="trainings">
- <div class="catalog-head"><h2>Оберіть тренінг</h2><p class="catalog-intro">Сесії тривають орієнтовно 1,5–2 години та проводяться українською. Фільтруйте програму за темою, форматом або регіоном. Записи проведених онлайн-сесій можна переглянути безпосередньо на цій сторінці.</p></div>
- <div class="filters">
-  <select class="filter" id="topic" aria-label="Тема"><option value="all">Усі теми</option><option value="bio">Біопрепарати</option><option value="biochar">Біочар</option><option value="tillage">Мінімальний обробіток</option><option value="restore">Відновлення ґрунтів</option></select>
-  <select class="filter" id="format" aria-label="Формат"><option value="all">Усі формати</option><option value="online">Онлайн</option><option value="person">Гібридно</option></select>
-  <select class="filter" id="region" aria-label="Регіон"><option value="all">Усі регіони</option><option value="kyiv">Київщина</option><option value="mykolaiv">Миколаївщина</option><option value="kharkiv">Харківщина</option><option value="chernihiv">Чернігівщина</option><option value="sumy">Сумщина</option><option value="dnipro">Дніпропетровщина</option></select>
-  <div class="count" id="count"></div>
+<section class="sec" id="directions"><div class="wrap">
+ <div class="head"><h2>Чотири напрями наших досліджень</h2><p>Кожен із них відповідає на практичне запитання: як заощадити, зберегти вологу, підтримати врожай і повернути до роботи пошкоджену землю.</p></div>
+ <div class="tiles">
+  <article class="tile"><b>01</b><h3>Мінімальний обробіток ґрунту</h3><p>Чи можна витрачати менше пального, рідше виїжджати в поле та берегти структуру ґрунту, не втрачаючи врожаю?</p></article>
+  <article class="tile"><b>02</b><h3>Біопрепарати</h3><p>Як вони впливають на врожайність і якість зерна та коли їх справді варто застосовувати?</p></article>
+  <article class="tile"><b>03</b><h3>Біовугілля (біочар)</h3><p>Чи допомагає воно утримувати вологу, як змінює ґрунт і як на нього реагують культури?</p></article>
+  <article class="tile"><b>04</b><h3>Ґрунти, пошкоджені війною</h3><p>Як відновити властивості й родючість землі, що постраждала від бойових дій?</p></article>
  </div>
- <div id="calendar"></div><div class="empty" id="empty">За цими параметрами сесій немає.</div>
+</div></section>
+<section class="aicfl" id="aicfl" data-site="kyiv" data-mode="tillage" aria-labelledby="aicfl-h">
+  <div class="aicfl-wrap">
+    <header class="aicfl-head">
+      <p class="aicfl-eyebrow">Схема досліджень · 2026</p>
+      <h2 id="aicfl-h">П’ять дослідів у двох дуже різних природних умовах</h2>
+      <p class="aicfl-lede">Перший майданчик розташований на родючих землях київського Лісостепу. Другий лежить у посушливому південному Степу, де поле постраждало від бойових дій.</p>
+    </header>
+
+    <div class="aicfl-stage">
+      <svg class="aicfl-link" aria-hidden="true"><path d=""/><circle r="3" cx="-9" cy="-9"/></svg>
+
+      <aside class="aicfl-sites">
+        <div class="aicfl-loc" role="group" aria-label="Місце досліджень">
+          <button type="button" class="aicfl-site is-on" data-site="kyiv" aria-pressed="true">
+            <span class="aicfl-sname">Київська область</span>
+            <span class="aicfl-ssub">Дослідницьке · Білоцерківський район</span>
+            <span class="aicfl-ssize">Дослідне поле площею 15 га</span>
+          </button>
+          <button type="button" class="aicfl-site" data-site="myk" aria-pressed="false">
+            <span class="aicfl-sname">Миколаївська область</span>
+            <span class="aicfl-ssub">Ясна Поляна</span>
+            <span class="aicfl-ssize">0,4 га для відновлення ґрунту</span>
+          </button>
+        </div>
+        <svg class="aicfl-map" viewBox="0 0 520 352" role="img" aria-label="Карта України з Київською та Миколаївською областями">
+          <path class="m-ua" d="M270.2,252.5L269.0,250.7L270.9,252.5L282.5,254.5L292.2,255.6L294.7,254.6L291.3,255.3L290.6,250.8L286.4,251.7L282.1,247.5L280.5,242.0L281.6,238.8L279.1,241.9L280.5,244.5L279.8,248.0L277.0,249.5L260.2,248.3L248.1,252.2L248.1,259.2L240.6,271.5L233.8,280.2L216.8,296.6L216.5,295.0L216.4,296.4L217.5,297.6L220.9,297.2L219.6,307.6L216.1,300.3L208.7,297.7L198.8,302.6L198.1,304.7L194.1,302.4L192.8,304.7L193.9,306.3L187.5,306.0L181.7,303.1L178.0,296.8L180.5,293.6L183.7,296.2L186.3,295.6L185.6,292.6L187.1,292.3L185.3,288.2L186.4,285.8L193.8,281.8L193.0,276.6L199.1,274.7L199.8,272.8L198.3,270.9L201.5,266.7L198.4,264.0L199.8,261.7L197.8,255.8L206.2,251.6L206.3,259.2L208.6,257.6L209.4,253.9L210.6,257.2L212.1,254.1L216.4,260.1L218.4,259.8L217.9,256.7L220.2,255.2L224.3,260.2L225.6,258.2L230.0,259.2L231.8,257.6L223.9,252.3L226.4,250.0L226.4,240.3L224.7,240.8L224.1,238.0L220.4,239.1L219.5,236.1L215.1,235.0L217.1,231.4L216.6,229.1L214.3,230.1L213.4,228.2L215.7,227.6L215.6,217.9L211.5,221.1L208.5,214.6L206.4,216.0L206.4,214.1L204.0,214.2L204.9,211.9L202.9,210.2L206.2,206.6L205.3,203.4L207.3,200.0L205.2,199.2L207.5,196.4L205.2,196.5L204.5,192.0L201.7,194.1L197.6,193.4L195.2,190.3L195.1,186.4L188.0,184.2L185.9,185.4L185.7,189.0L183.9,184.6L180.5,185.9L181.8,181.5L177.8,183.2L176.9,181.0L174.5,182.0L174.1,178.5L161.0,171.4L156.8,174.7L153.2,173.3L152.3,176.3L147.8,176.0L146.8,173.7L144.8,174.1L145.7,176.2L144.3,176.8L140.9,174.3L136.8,174.6L139.5,177.4L139.4,179.5L135.6,177.0L133.9,181.8L126.0,184.1L121.9,192.0L97.7,195.3L92.3,201.9L85.9,203.2L84.4,199.2L81.0,198.4L77.1,193.0L77.5,190.9L76.8,193.4L67.8,196.0L48.5,190.9L46.3,192.7L38.7,186.7L36.4,191.4L31.8,191.0L32.4,193.0L30.9,193.6L29.5,192.5L30.6,189.5L29.0,186.8L22.5,187.2L22.0,183.6L20.1,181.4L16.7,181.9L13.5,174.7L10.2,174.9L10.6,168.1L15.6,163.3L16.7,156.0L22.2,146.2L30.9,149.5L30.9,146.2L25.8,142.9L26.8,135.2L23.9,128.1L41.6,104.4L53.8,92.6L61.4,91.5L63.4,87.7L64.5,82.1L60.3,75.6L65.5,72.5L60.7,69.1L57.9,60.8L51.7,54.9L53.3,49.7L51.0,46.4L52.5,46.1L50.6,41.2L55.4,39.4L61.4,43.0L70.3,35.9L69.7,33.6L71.8,30.6L88.1,29.8L94.4,26.8L106.6,29.6L105.5,28.7L116.7,28.3L143.0,36.5L150.0,35.0L150.1,39.5L151.9,39.9L151.1,42.1L164.4,42.0L163.0,45.8L165.4,47.4L167.8,44.5L167.0,41.4L171.4,42.4L170.4,43.9L174.9,43.0L179.2,38.8L179.1,41.0L181.8,44.7L185.0,42.4L190.2,43.5L190.9,48.6L192.4,47.7L192.9,49.8L194.7,43.9L204.3,39.9L208.5,51.4L213.5,50.6L214.5,47.1L220.1,45.3L220.1,48.0L221.6,48.7L232.3,45.8L236.8,49.5L236.6,52.4L242.3,56.3L244.4,55.1L245.4,51.3L243.5,49.2L244.5,47.7L241.4,42.3L242.7,41.9L241.6,39.2L244.6,37.4L244.3,35.1L247.9,29.6L253.0,25.7L253.6,21.8L258.8,21.2L262.0,23.8L266.8,19.6L278.9,20.9L281.5,22.4L280.3,23.8L285.3,24.1L292.8,19.4L291.6,19.2L291.6,16.2L293.7,15.3L293.1,11.5L307.1,15.3L315.0,10.0L324.6,10.8L323.6,12.5L325.7,13.0L332.1,10.3L341.1,19.7L339.6,22.5L340.6,25.3L349.4,32.8L349.6,37.1L340.1,39.4L346.4,45.5L344.0,49.8L347.2,52.3L344.3,56.1L356.2,56.8L357.7,59.9L369.7,57.8L369.6,63.7L376.8,65.5L374.4,66.5L374.5,69.3L376.6,70.6L376.9,75.3L379.0,76.4L378.2,80.0L379.2,80.4L376.4,81.6L376.3,84.5L381.7,90.0L382.1,93.4L385.9,93.9L388.5,90.6L395.0,89.9L401.3,96.5L405.1,94.9L411.1,99.6L417.3,94.7L434.4,89.6L434.2,93.8L438.4,95.7L438.5,101.3L441.7,105.4L446.4,107.2L449.4,112.8L454.6,109.5L453.4,105.3L457.5,105.1L458.1,108.4L461.9,110.2L466.3,110.5L467.4,108.3L467.6,111.3L473.4,114.1L474.2,117.1L481.0,113.3L484.0,118.8L493.0,119.7L494.3,124.6L498.4,127.0L507.5,124.6L508.4,126.5L504.8,128.6L504.5,131.3L509.3,135.8L509.9,139.8L504.6,142.7L502.0,147.8L494.7,148.5L498.9,154.9L503.5,155.7L504.7,153.7L506.0,155.6L503.1,158.8L498.2,156.7L494.3,166.4L499.7,168.3L499.5,172.0L502.2,177.0L499.3,178.9L501.4,180.5L503.4,178.6L504.3,181.2L502.1,182.2L499.1,188.9L500.5,190.0L497.5,190.1L498.9,193.6L496.5,198.9L471.7,197.3L469.8,204.8L466.8,204.2L465.5,206.5L457.0,209.3L456.8,217.0L454.5,220.6L457.7,220.6L457.7,222.1L454.9,223.7L454.8,228.3L451.0,232.3L452.2,230.6L450.2,228.6L436.7,229.2L435.2,230.3L435.1,230.7L435.3,231.0L435.2,231.2L435.0,230.5L432.8,234.2L430.1,237.9L429.3,238.6L427.4,235.4L418.4,240.8L416.2,245.8L414.4,248.5L416.1,245.7L415.7,244.4L410.5,242.4L402.4,246.2L401.4,247.3L402.0,247.1L400.0,251.1L399.2,252.3L397.9,253.9L396.3,254.5L399.4,252.0L400.5,250.0L401.3,248.1L400.3,250.1L398.4,246.8L388.5,247.0L388.7,248.7L378.0,256.6L372.9,264.4L375.4,259.9L372.8,260.3L372.9,257.1L360.4,268.1L357.0,267.2L354.5,267.7L355.7,271.0L353.2,275.3L355.8,277.1L354.8,278.2L355.0,279.4L355.4,278.2L355.2,279.5L350.6,282.9L351.0,283.8L353.0,283.3L358.9,278.9L356.1,283.1L359.5,283.4L356.4,286.4L357.7,286.9L362.1,285.2L361.8,288.5L364.6,287.9L364.3,289.2L366.3,289.8L366.7,290.8L367.1,291.1L367.6,292.2L368.4,294.7L368.6,295.9L368.3,294.5L367.5,292.2L367.0,291.1L366.8,290.9L366.6,290.6L366.1,292.0L366.6,292.2L366.6,292.0L366.8,292.3L367.1,292.2L367.0,292.8L367.7,293.2L367.5,293.9L367.6,294.2L368.0,294.2L368.2,295.9L368.6,296.2L366.1,298.0L365.0,301.4L367.7,301.5L367.8,301.4L367.3,300.7L366.7,299.2L366.8,299.8L366.6,298.8L366.7,299.8L366.3,298.1L368.8,302.2L375.3,304.6L375.4,306.8L378.8,305.3L378.7,304.1L374.0,300.3L364.5,284.8L374.0,299.4L380.0,304.6L385.4,302.5L389.0,296.7L392.5,301.0L396.6,297.2L401.0,296.4L409.7,298.2L411.0,300.5L406.5,301.4L406.8,303.2L404.7,304.5L405.7,312.2L404.4,313.4L388.8,316.5L384.7,312.0L379.4,311.5L376.3,314.1L377.3,315.8L375.4,316.9L376.2,318.5L372.7,317.8L367.8,324.9L364.7,322.9L358.0,324.2L350.5,328.4L347.5,335.1L342.5,337.4L341.4,340.1L330.6,341.8L326.8,337.0L323.7,337.2L320.7,333.7L326.8,332.6L324.3,331.7L325.5,323.1L327.1,321.2L324.4,310.8L321.1,308.2L317.4,310.2L307.7,301.4L300.6,303.3L296.2,302.0L295.9,300.1L314.1,286.5L314.5,285.7L314.9,283.4L315.1,282.9L317.0,285.2L327.2,279.4L329.1,281.4L329.1,278.7L331.3,277.8L329.2,276.4L327.3,277.0L327.2,269.2L324.4,269.7L326.1,271.7L324.0,271.7L324.5,273.5L323.0,272.7L321.9,273.6L319.4,270.0L318.1,271.6L318.1,269.3L315.8,270.4L316.5,268.5L316.5,265.8L314.0,269.7L310.8,268.2L311.0,270.2L303.8,269.7L297.6,272.1L288.9,269.4L289.9,266.9L287.9,267.5L287.8,266.4L284.1,264.1L281.9,264.2L279.7,261.7L279.2,262.1L279.1,263.8L278.7,263.5L277.9,263.4L277.5,263.9L276.8,263.2L276.5,263.8L276.6,261.4L278.0,260.9L279.8,261.0L281.4,260.7L284.4,258.8L283.0,256.1L275.6,254.2L274.7,254.8L274.1,256.3L274.5,256.7L270.2,252.5ZM360.4,281.7L361.6,278.5L361.0,276.6L361.1,276.5L361.2,277.0L361.9,277.6L360.9,274.2L359.5,272.6L358.9,274.5L356.4,270.6L359.7,271.8L360.5,268.6L364.8,284.7L362.6,280.7L360.4,281.7Z"/>
+          <path class="m-ob m-kyiv" d="M220.1,45.3L220.1,48.0L221.6,48.7L232.3,45.8L235.3,47.8L236.8,49.5L236.6,52.4L242.7,56.7L241.2,57.7L242.2,59.6L240.9,60.1L241.2,66.2L244.0,66.0L246.2,71.2L248.6,72.3L247.8,76.6L258.4,76.4L261.1,80.2L261.3,83.2L259.6,83.9L264.0,87.8L265.2,86.4L266.7,87.8L272.4,86.9L276.6,85.4L276.6,83.5L278.7,82.4L281.4,86.0L284.3,86.2L283.8,88.1L281.6,88.4L283.9,92.0L285.5,91.5L284.7,93.1L287.0,93.3L285.0,96.8L285.9,99.1L280.8,102.1L281.9,103.5L280.0,106.2L282.1,106.9L279.9,107.8L279.9,110.9L277.5,110.0L274.8,114.9L272.0,114.6L271.1,112.5L268.8,115.1L266.8,112.8L267.2,109.4L263.3,109.1L263.0,110.4L265.5,112.5L260.7,114.9L261.1,121.4L258.6,125.6L259.2,127.1L254.8,132.6L252.8,132.9L252.5,135.3L247.5,136.4L244.1,134.8L241.6,136.6L240.4,135.0L237.7,140.3L232.6,138.7L232.8,136.6L231.1,136.5L230.5,138.9L228.1,136.4L225.9,137.2L226.0,139.8L224.1,142.4L220.7,142.7L219.3,139.3L217.3,139.9L213.6,134.7L216.1,131.7L214.8,130.0L215.8,129.1L213.5,125.5L214.5,123.8L213.4,120.5L211.7,119.9L211.8,116.7L217.7,114.3L217.4,113.0L219.8,111.4L217.6,104.2L218.8,102.2L217.5,101.1L219.0,99.0L218.0,97.6L218.8,95.1L217.0,95.0L217.3,93.2L215.2,91.0L211.9,91.3L213.5,90.2L212.3,89.0L213.8,89.0L212.4,87.2L213.4,84.2L212.0,82.9L216.2,78.3L215.4,76.6L212.8,76.5L214.9,74.8L211.1,69.2L213.8,64.6L209.3,60.4L208.6,61.8L207.1,56.1L210.6,53.7L210.1,50.4L213.5,50.6L214.5,47.1L220.1,45.3Z"/>
+          <path class="m-ob m-myk" d="M256.4,182.1L259.5,182.5L261.5,186.9L268.4,186.3L268.6,189.6L271.1,186.4L276.1,187.4L276.6,189.9L275.1,190.2L275.8,194.1L278.3,193.3L279.6,197.3L278.1,200.7L284.2,199.3L286.5,202.2L290.9,199.0L292.7,200.5L300.8,199.2L300.6,195.0L303.2,194.5L301.7,192.5L307.3,192.3L306.7,190.4L310.0,189.7L310.1,194.8L312.6,196.5L312.2,202.6L309.5,203.2L310.7,207.5L309.1,208.7L312.9,208.5L312.9,211.4L314.2,210.7L314.0,215.8L312.2,216.1L312.2,213.6L311.0,215.6L311.4,217.5L313.6,217.0L313.2,221.7L315.3,223.4L309.2,225.4L307.7,229.4L312.2,232.4L310.9,234.4L308.9,233.1L309.7,236.0L305.8,237.6L308.8,239.1L302.0,240.7L301.7,239.0L297.4,238.2L297.3,240.6L292.7,240.3L292.2,241.8L288.9,239.7L288.7,242.8L284.2,243.9L285.0,246.4L282.1,247.5L280.5,242.0L281.6,238.8L279.1,241.9L280.5,244.5L279.8,248.0L277.0,249.5L272.8,247.9L271.2,248.3L270.2,249.9L259.8,248.8L259.3,240.2L255.3,235.2L263.0,232.3L262.4,226.1L258.0,226.8L259.6,222.2L255.5,223.4L254.9,221.3L252.4,221.8L250.8,214.8L251.5,210.6L247.9,209.2L249.1,206.3L246.6,208.3L238.9,206.9L238.1,202.0L239.4,200.0L236.5,199.6L235.9,194.6L233.1,188.9L237.2,187.5L235.8,185.8L237.5,184.5L244.4,185.2L247.2,183.6L252.2,185.0L256.4,182.1ZM270.9,252.5L275.8,252.1L278.7,253.4L274.7,254.8L274.1,256.3L274.5,256.7L270.2,252.5L269.0,250.7L270.9,252.5Z"/>
+          <g class="m-pin m-pin-kyiv" data-site="kyiv" tabindex="0" role="button" aria-label="Обрати Київську область"><circle class="halo" cx="230.6" cy="116.9" r="14"/><circle id="aicfl-mk-kyiv" cx="230.6" cy="116.9" r="6"/><text x="220.6" y="120.9" text-anchor="end">Київ</text></g>
+          <g class="m-pin m-pin-myk" data-site="myk" tabindex="0" role="button" aria-label="Обрати Миколаївську область"><circle class="halo" cx="276.5" cy="214.9" r="11"/><circle id="aicfl-mk-myk" cx="276.5" cy="214.9" r="6"/><text x="265.5" y="218.9" text-anchor="end">Миколаїв</text></g>
+        </svg>
+        <p class="aicfl-mapnote">Миколаївську ділянку на карті позначено приблизно, лише в межах області.</p>
+      </aside>
+
+      <div class="aicfl-exhibit">
+        <div class="aicfl-modes" role="group" aria-label="Що досліджували">
+          <button type="button" class="is-on" data-mode="tillage" aria-pressed="true"><i>01</i>Обробіток ґрунту</button>
+          <button type="button" data-mode="bio" aria-pressed="false"><i>02</i>Біопрепарати</button>
+          <button type="button" data-mode="biochar" aria-pressed="false"><i>03</i>Біовугілля</button>
+          <button type="button" data-mode="combo" aria-pressed="false"><i>04</i>Комбінований</button>
+        </div>
+        <figure class="aicfl-fig">
+          <svg class="aicfl-field" viewBox="0 0 1000 300" role="group" aria-label="Схема дослідного поля"><g class="gk"></g><g class="gm"></g></svg>
+          <figcaption class="aicfl-cap" aria-live="polite"></figcaption>
+        </figure>
+        <div class="aicfl-notes"></div>
+        <div class="aicfl-measure">
+          <p class="aicfl-mlabel"></p>
+          <ul class="aicfl-mlist"></ul>
+        </div>
+        <div class="aicfl-scale" aria-label="Розміри ділянок в одному масштабі: 15 гектарів і 0,4 гектара">
+          <svg viewBox="0 0 250 40" aria-hidden="true"><rect class="sk" x="0" y="6" width="128" height="30"/><rect class="sm" x="146" y="6" width="20.9" height="4.9"/></svg>
+          <span>Площі в одному масштабі: 15&nbsp;га і 0,4&nbsp;га</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="aicfl-cmp">
+      <h3>Два поля — два різні виклики</h3>
+      <div class="aicfl-cols">
+        <div><p class="aicfl-k">Київ</p><p>Родючі ґрунти й доволі регулярні опади. Тут порівнювали ощадні технології у звичних для Лісостепу умовах.</p></div>
+        <div><p class="aicfl-k">Миколаїв</p><p>Спека, посуха та пошкоджена війною земля. Тут шукали, як повернути ґрунту родючість після гуманітарного розмінування.</p></div>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section class="evidence" id="evidence">
- <div class="evidence-head">
-  <h2>Спочатку перевірили у полі. Тепер показуємо, що спрацювало.</h2>
-  <p class="evidence-lead">Тренінги побудовані на польових випробуваннях 2026 року. Ми порівнювали системи обробітку, біопрепарати та біочар і вимірювали не лише врожайність, а й пальне, витрати, вологу та стан ґрунту.</p>
+<style>
+.aicfl{--bg:#103e31;--bg2:#103e31;--ivory:#fffaf0;--or:#edb34f;--gr:#789887;--mu:#c4dcc8;--ln:rgba(244,240,230,.14);
+  position:relative;padding:clamp(64px,9vw,120px) 0;background:var(--bg);color:var(--ivory);
+  font-family:Manrope,Arial,sans-serif;overflow:hidden;box-sizing:border-box}
+.aicfl *,.aicfl *::before,.aicfl *::after{box-sizing:border-box}
+.aicfl-wrap{width:min(1180px,calc(100% - 40px));margin:0 auto}
+.aicfl p,.aicfl h2,.aicfl h3,.aicfl ul,.aicfl figure{margin:0;padding:0}
+:where(.aicfl) button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left;border-radius:0}
+.aicfl-eyebrow{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--or);font-weight:500}
+.aicfl h2{font-family:Manrope,Arial,sans-serif;font-weight:500;font-size:clamp(38px,5.6vw,72px);line-height:1.08;letter-spacing:-.025em;margin:14px 0 22px;max-width:900px;color:var(--ivory)}
+.aicfl-lede{font-size:clamp(16px,1.6vw,20px);line-height:1.55;color:#b9c9be;max-width:720px}
+.aicfl-stage{position:relative;display:grid;grid-template-columns:290px minmax(0,1fr);gap:clamp(28px,4vw,56px);margin-top:clamp(40px,6vw,72px)}
+.aicfl-link{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible;z-index:2}
+.aicfl-link path{fill:none;stroke:var(--or);stroke-width:1;opacity:.6;stroke-dasharray:var(--len,1000);stroke-dashoffset:var(--len,1000);transition:stroke-dashoffset 1s cubic-bezier(.3,.6,.2,1)}
+.aicfl-link.on path{stroke-dashoffset:0}.aicfl-link circle{fill:var(--or)}
+/* sites */
+.aicfl-loc{display:grid;gap:0;border-top:1px solid var(--ln)}
+.aicfl-site{display:block;padding:16px 0 16px 18px;border-bottom:1px solid var(--ln);position:relative;opacity:.55;transition:opacity .4s}
+.aicfl-site::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:2px;background:var(--or);transform:scaleY(0);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.aicfl-site:hover,.aicfl-site.is-on{opacity:1}.aicfl-site.is-on::before{transform:scaleY(1)}
+.aicfl-sname{display:block;font-family:Manrope,Arial,sans-serif;font-size:25px;line-height:1.15;letter-spacing:-.01em}
+.aicfl-ssub{display:block;font-size:12.5px;color:var(--mu);margin-top:6px}
+.aicfl-ssize{display:block;font-size:12.5px;color:var(--or);margin-top:3px}
+.aicfl-map{display:block;width:100%;height:auto;margin-top:26px;overflow:visible}
+.m-ua{fill:rgba(244,240,230,.05);stroke:rgba(244,240,230,.45);stroke-width:.8;stroke-linejoin:round}
+.m-ob{stroke:rgba(244,240,230,.5);stroke-width:.7;fill:rgba(244,240,230,.14);transition:fill .5s}
+[data-site="kyiv"] .m-kyiv,[data-site="myk"] .m-myk{fill:rgba(232,169,62,.5)}
+.m-pin{cursor:pointer;outline:none}.m-pin .halo{fill:transparent}
+.m-pin circle:not(.halo){fill:var(--ivory);stroke:var(--bg);stroke-width:2;transition:fill .4s}
+.m-pin text{font-size:17px;fill:var(--mu);paint-order:stroke;stroke:var(--bg);stroke-width:3px;transition:fill .4s}
+[data-site="kyiv"] .m-pin-kyiv circle:not(.halo),[data-site="myk"] .m-pin-myk circle:not(.halo){fill:var(--or)}
+[data-site="kyiv"] .m-pin-kyiv text,[data-site="myk"] .m-pin-myk text{fill:var(--ivory)}
+.m-pin:focus-visible circle:not(.halo){stroke:var(--or)}
+.aicfl-mapnote{font-size:11px;color:#7f9187;margin-top:8px}
+/* exhibit */
+.aicfl-modes{display:flex;gap:clamp(14px,2.4vw,30px);border-bottom:1px solid var(--ln);margin-bottom:22px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;transition:opacity .4s}
+.aicfl-modes::-webkit-scrollbar{display:none}
+.aicfl-modes button{white-space:nowrap;padding:0 0 14px;font-size:15px;color:var(--mu);position:relative;transition:color .3s}
+.aicfl-modes i{font-style:normal;font-size:11px;color:var(--or);margin-right:8px;letter-spacing:.08em}
+.aicfl-modes button::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--or);transform:scaleX(0);transform-origin:left;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.aicfl-modes button:hover{color:var(--ivory)}.aicfl-modes button.is-on{color:var(--ivory)}.aicfl-modes button.is-on::after{transform:scaleX(1)}
+[data-site="myk"] .aicfl-modes{display:none}
+.aicfl-fig{position:relative}
+.aicfl-field{display:block;width:100%;height:auto;overflow:visible}
+.aicfl-field text{font-family:Manrope,Arial,sans-serif;fill:var(--ivory)}
+.aicfl-field g.gk,.aicfl-field g.gm{transition:opacity .6s ease,visibility .6s}
+[data-site="kyiv"] .gm,[data-site="myk"] .gk{opacity:0;visibility:hidden;pointer-events:none}
+.aicfl-cap{margin-top:18px;min-height:3.4em;font-size:15px;line-height:1.6;color:#cbd8cf;max-width:760px}
+.aicfl-notes{margin-top:10px;font-size:13px;color:var(--mu);display:flex;flex-wrap:wrap;gap:6px 26px}
+.aicfl-notes b{font-weight:500;color:var(--ivory)}.aicfl-notes .sw{display:inline-block;width:10px;height:10px;margin-right:7px;vertical-align:-1px}
+.sw.w{background:#e8a93e}.sw.b{background:#d3e4d4}
+.aicfl-measure{margin-top:34px;padding-top:16px;border-top:1px solid var(--ln)}
+.aicfl-mlabel{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--or);margin-bottom:10px}
+.aicfl-mlist{list-style:none;display:flex;flex-wrap:wrap;font-family:Manrope,Arial,sans-serif;font-size:clamp(15px,1.5vw,18px);color:#dfe6dc}
+.aicfl-mlist li{padding-right:14px;margin-right:14px;position:relative;line-height:1.9}
+.aicfl-mlist li:not(:last-child)::after{content:"";position:absolute;right:0;top:50%;width:1px;height:.9em;background:var(--ln);transform:translateY(-50%)}
+.aicfl-scale{margin-top:26px;display:flex;align-items:center;gap:14px;font-size:12px;color:#7f9187}
+.aicfl-scale svg{width:200px;height:auto;flex:none}
+.aicfl-scale rect{fill:rgba(244,240,230,.16);stroke:rgba(244,240,230,.4);stroke-width:.6;transition:fill .4s}
+[data-site="kyiv"] .aicfl-scale .sk,[data-site="myk"] .aicfl-scale .sm{fill:var(--or);stroke:var(--or)}
+/* field internals */
+.fl-strip{transform-box:fill-box;transform-origin:left center;outline:none;cursor:pointer;transition:opacity .6s}
+.aicfl-field.vert .fl-strip{transform-origin:center top}
+.aicfl:not(.in) .fl-strip{transform:scaleX(0)}.aicfl.in .fl-strip{animation:aicflH 1.2s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i)*.16s)}
+.aicfl:not(.in) .vert .fl-strip{transform:scaleY(0)}.aicfl.in .vert .fl-strip{animation-name:aicflV}
+@keyframes aicflH{from{transform:scaleX(0)}to{transform:none}}@keyframes aicflV{from{transform:scaleY(0)}to{transform:none}}
+.fl-labs,.fl-ruler{transition:opacity .6s}.aicfl:not(.in) .fl-labs,.aicfl:not(.in) .fl-ruler{opacity:0}.aicfl.in .fl-labs,.aicfl.in .fl-ruler{animation:aicflF 1s ease .9s both}
+@keyframes aicflF{from{opacity:0}to{opacity:1}}
+.fl-lane,.fl-nest,.fl-inset{opacity:0;transition:opacity .6s;pointer-events:none}
+[data-mode="bio"] .fl-lane{opacity:1}
+[data-mode="biochar"] .fl-nest,[data-mode="combo"] .fl-nest{opacity:1}[data-mode="combo"] .fl-inset{opacity:1;pointer-events:auto}
+[data-mode="biochar"] .fl-strip,[data-mode="combo"] .fl-strip{opacity:.38}
+[data-mode="bio"] .fl-strip .base{opacity:.7}
+[data-mode="biochar"] .fl-labs,[data-mode="combo"] .fl-labs{opacity:.45!important}
+.fl-strip:hover,.fl-strip:focus-visible{filter:brightness(1.18)}
+.fl-strip:focus-visible rect.base{stroke:var(--or);stroke-width:1.5}
+.fl-lane-t{font-size:10.5px;fill:rgba(244,240,230,.82)!important}
+.fl-nest .blk,.fl-nest .quad{opacity:0;transition:opacity .6s}[data-mode="biochar"] .fl-nest .blk,[data-mode="combo"] .fl-nest .quad{opacity:1}
+.fl-nest rect{stroke:rgba(8,32,25,.75);stroke-width:1}.fl-nest rect.ol{fill:none;stroke:var(--or);stroke-width:1.8}
+.fl-nest text{font-size:11px;fill:#fff}
+.fl-inset .q{cursor:default}
+.fl-inset text{font-size:10.5px}
+.fl-con{stroke:var(--or);stroke-width:.9;opacity:.8}
+.fl-q{transition:filter .3s;cursor:pointer;outline:none}.fl-q:hover,.fl-q:focus-visible{filter:brightness(1.15)}
+.gm .fl-q rect.qb{transition:filter .3s}
+.aicfl.in .gm .fl-q{animation:aicflF .9s ease both;animation-delay:calc(var(--i)*.12s)}
+[data-site="myk"] .gm .fl-q{animation:aicflF .9s ease both;animation-delay:calc(var(--i)*.12s)}
+.gm .qn{font-family:Manrope,Arial,sans-serif;font-size:15px}.gm .fl-q rect.qb{shape-rendering:geometricPrecision}.gm .qs{font-size:11px;fill:rgba(244,240,230,.78)}
+/* comparison */
+.aicfl-cmp{margin-top:clamp(64px,9vw,120px);padding-top:clamp(36px,5vw,56px);border-top:1px solid var(--ln)}
+.aicfl-cmp h3{font-family:Manrope,Arial,sans-serif;font-weight:500;font-size:clamp(30px,4.2vw,54px);line-height:1.12;letter-spacing:-.02em;max-width:820px}
+.aicfl-cols{display:grid;grid-template-columns:1fr 1fr;margin-top:38px}
+.aicfl-cols>div{padding:0 clamp(18px,3vw,44px) 0 0}.aicfl-cols>div+div{padding:0 0 0 clamp(18px,3vw,44px);border-left:1px solid var(--ln)}
+.aicfl-k{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--or);margin-bottom:12px!important;font-weight:500}
+.aicfl-cols p:not(.aicfl-k){font-size:16px;line-height:1.65;color:#c3d1c8}
+@media (max-width:900px){.aicfl-stage{grid-template-columns:1fr}.aicfl-link{display:none}.aicfl-loc{grid-template-columns:1fr 1fr;border-bottom:0}.aicfl-site{border-bottom:1px solid var(--ln)}
+  .aicfl-sname{font-size:21px}.aicfl-map{max-width:300px;margin:18px auto 0}.aicfl-mapnote{text-align:center}}
+@media (max-width:560px){.aicfl-loc{grid-template-columns:1fr}.aicfl-cols{grid-template-columns:1fr}.aicfl-cols>div{padding:0 0 24px}.aicfl-cols>div+div{padding:24px 0 0;border-left:0;border-top:1px solid var(--ln)}.aicfl-cap{font-size:14.5px}}
+@media (prefers-reduced-motion:reduce){.aicfl *,.aicfl *::before,.aicfl *::after{animation:none!important;transition:none!important}.aicfl:not(.in) .fl-strip,.aicfl:not(.in) .fl-labs,.aicfl:not(.in) .fl-ruler{transform:none;opacity:1}}
+
+@media(max-width:900px){.aicfl-stage{grid-template-columns:minmax(0,1fr)!important}.aicfl-stage>*,.aicfl-sites,.aicfl-loc,.aicfl-site{min-width:0}.aicfl-sname,.aicfl-ssub,.aicfl-ssize,.aicfl-mapnote{overflow-wrap:anywhere}.aicfl-modes{flex-wrap:wrap;overflow:visible;gap:8px 20px}}
+</style>
+
+<script>
+(function(){
+var root=document.getElementById('aicfl');if(!root||root.__init)return;root.__init=true;
+var NS='http://www.w3.org/2000/svg';
+function q(s,r){return (r||root).querySelector(s)}function qa(s,r){return Array.prototype.slice.call((r||root).querySelectorAll(s))}
+function E(t,a,p,x){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);if(x!=null)e.textContent=x;if(p)p.appendChild(e);return e}
+var svg=q('.aicfl-field'),gK=q('.gk'),gM=q('.gm'),cap=q('.aicfl-cap'),notes=q('.aicfl-notes'),mq=window.matchMedia('(max-width:760px)');
+var site='kyiv',mode='tillage',vert=false,idleCap='';
+
+var st0=document.createElement('style');
+st0.textContent='.fl-sub{opacity:0;transition:opacity .6s;pointer-events:none}'+
+ '[data-mode="biochar"] .fl-sub,[data-mode="combo"] .fl-sub{opacity:1;pointer-events:auto}'+
+ '.fl-sub .ss{transition:opacity .5s;cursor:default;outline:none}'+
+ '[data-mode="biochar"] .fl-sub .ss.nb{opacity:.2}'+
+ '.fl-sub .ss text{fill:#fff}'+
+ '.fl-sub .ss:hover,.fl-sub .ss:focus-visible{filter:brightness(1.18)}'+
+ '.fl-sub rect.ol{fill:none;stroke:var(--or);stroke-width:1.8;pointer-events:none}'+
+ '.fl-sub rect.ol2{fill:none;stroke:rgba(244,240,230,.5);stroke-width:1;stroke-dasharray:4 3;pointer-events:none}';
+document.head.appendChild(st0);
+
+var ST=[{id:'trad',l:['Традиційний','обробіток'],m:'вітчизняна техніка',ha:'3,84 га',c:'#b8751b',v0:0,v1:48,d:'Традиційний обробіток · вітчизняна техніка · 3,84 га'},
+ {id:'dmt',l:['Вітчизняний','Mini-till'],m:'вітчизняна техніка',ha:'3,84 га',c:'#486a53',v0:48,v1:96,d:'Вітчизняний Mini-till · вітчизняна техніка · 3,84 га'},
+ {id:'fmt',l:['Імпортний','Mini-till'],m:'імпортна техніка',ha:'3,84 га',c:'#516a5c',v0:96,v1:144,d:'Імпортний Mini-till · імпортна техніка · 3,84 га'},
+ {id:'st',l:['Strip-till'],m:'імпортна техніка',ha:'1,92 га',c:'#1b5a47',v0:144,v1:168,d:'Strip-till · імпортна техніка · 1,92 га — удвічі менша площа, ніж в інших систем'}];
+
+var SUB=[
+ {k:'ctrl',l:'Контроль',f:'rgba(244,240,230,.16)',bc:true,d:'Контроль · без біопрепаратів і біовугілля · 0,48 га'},
+ {k:'bio',l:'Біопрепарати',f:'rgba(211,228,212,.45)',bc:false,d:'Біопрепарати · 0,48 га'},
+ {k:'both',l:'Біовугілля + біопрепарати',f:'rgba(232,169,62,.62)',bc:false,d:'Біовугілля + біопрепарати · комбінований варіант · 0,48 га'},
+ {k:'char',l:'Біовугілля',f:'rgba(12,40,31,.92)',bc:true,d:'Біовугілля · 5 т/га · 0,48 га'}];
+
+var CAP={
+ tillage:'Чотири системи обробітку порівнювали поруч, на одному полі площею 15 га. Кожна смуга завдовжки близько 800 м, і на кожній росли яра пшениця та ярий ячмінь.',
+ bio:'У кожній системі обробітку й на обох культурах ділянки з біопрепаратами порівнювали з контролем без них.',
+ biochar:'Біовугілля (5 т/га) внесли на смузі площею 0,48 га під ярий ячмінь за вітчизняної технології Mini-till. Її порівнювали з контрольною смугою такої самої площі.',
+ combo:'Ячмінну половину смуги вітчизняного Mini-till (1,92 га) поділили на чотири смуги по 0,48 га: контроль, біопрепарати, біовугілля та їх поєднання. Так перевіряли, чи підсилюють вони дію одне одного.',
+ myk:'Ділянка 0,4 га в південному Степу на землі, що постраждала від бойових дій. Тут випробували чотири варіанти відновлення ґрунту, а їхню дію оцінювали за гірчицею.'};
+var NOTE={
+ tillage:'<span><i class="sw w"></i>Яра пшениця</span><span><i class="sw b"></i>Ярий ячмінь</span><span>Смуги показано ширшими для наочності, співвідношення площ збережено.</span>',
+ bio:'<span><b>Mycofriend</b> · передпосівна обробка насіння</span><span><b>Azotohelp K + Liposam</b> · обприскування у фазі BBCH 37</span>',
+ biochar:'<span><b>Біовугілля</b> · 5 т/га · суцільно перед сівбою ячменю</span><span>Кожна смуга — 0,48 га (чверть від 1,92 га), контроль такої самої площі.</span>',
+ combo:'<span><b>Контроль</b> · <b>Біопрепарати</b> · <b>Біовугілля</b> · <b>Біовугілля + біопрепарати</b></span><span>Чотири смуги по 0,48 га = 1,92 га (ячмінна половина смуги). Порядок смуг показано умовно.</span>',
+ myk:'<span><b>Біопрепарати</b> · Ecostern Detoxicant 1,5 л/га · Groundfix 5 л/га</span><span><b>Біовугілля</b> · 5 т/га</span><span>Дію оцінювали за <b>гірчицею</b></span>'};
+var MEAS={kyiv:['Що вимірювали в Дослідницькому',['Витрата пального','Продуктивність техніки','Викиди CO₂','Вологість ґрунту','Ущільнення','Якість сівби','Забур’яненість','Урожайність','Якість врожаю','Агрохімія ґрунту','Мікробіологія ґрунту']],
+ myk:['Що вимірювали в Ясній Поляні',['Важкі метали в ґрунті','Важкі метали в рослинах','Залишки вибухових речовин у ґрунті','Щільність ґрунту','Вологість ґрунту','Мікробіологічна активність','Фітосанітарний стан','Реакція гірчиці']]};
+
+function geom(v){var g=v?{W:404,H:596,ox:24,oy:76,su:.62,sv:2.2}:{W:1000,H:300,ox:176,oy:34,su:1,sv:1.5};
+ g.rc=function(u0,v0,u1,v1){return v?{x:g.ox+v0*g.sv,y:g.oy+u0*g.su,w:(v1-v0)*g.sv,h:(u1-u0)*g.su}:{x:g.ox+u0*g.su,y:g.oy+v0*g.sv,w:(u1-u0)*g.su,h:(v1-v0)*g.sv}};
+ g.pt=function(u,v){var r=g.rc(u,v,u,v);return [r.x,r.y]};return g}
+function clear(n){while(n.firstChild)n.removeChild(n.firstChild)}
+function R(p,r,a){a=a||{};a.x=r.x;a.y=r.y;a.width=r.w;a.height=r.h;return E('rect',a,p)}
+
+function buildK(G){clear(gK);var d=E('defs',{},gK);
+ function pat(id,col){var p=E('pattern',{id:id,patternUnits:'userSpaceOnUse',width:vert?5:8,height:vert?8:5},d);
+  E('line',vert?{x1:2,y1:0,x2:2,y2:8,stroke:col,'stroke-width':1}:{x1:0,y1:2,x2:8,y2:2,stroke:col,'stroke-width':1},p)}
+ pat('aicflW','rgba(232,169,62,.34)');pat('aicflB','rgba(211,228,212,.26)');
+ var h=E('pattern',{id:'aicflH',patternUnits:'userSpaceOnUse',width:6,height:6,patternTransform:'rotate(45)'},d);E('line',{x1:0,y1:0,x2:0,y2:6,stroke:'rgba(244,240,230,.34)','stroke-width':1.2},h);
+ ST.forEach(function(s,i){var vm=(s.v0+s.v1)/2;
+  var g=E('g',{'class':'fl-strip',style:'--i:'+i,tabindex:0,role:'button','data-d':s.d,'aria-label':s.d},gK);
+  R(g,G.rc(0,s.v0,800,s.v1),{fill:s.c,'class':'base'});
+  R(g,G.rc(0,s.v0,400,s.v1),{fill:'url(#aicflW)'});R(g,G.rc(400,s.v0,800,s.v1),{fill:'url(#aicflB)'});
+  var lc=E('g',{'class':'fl-lane'},g);
+  R(lc,G.rc(0,s.v0,800,vm),{fill:'url(#aicflH)'});R(lc,G.rc(0,vm,800,s.v1),{fill:'rgba(143,191,127,.34)'});
+  var m=G.rc(0,s.v0,800,s.v1);E('line',{x1:m.x,y1:m.y+m.h,x2:m.x+(vert?m.w:m.w),y2:m.y+m.h,stroke:'rgba(8,32,25,.7)','stroke-width':1.2},g);
+  if(vert)E('line',{x1:m.x+m.w,y1:m.y,x2:m.x+m.w,y2:m.y+m.h,stroke:'rgba(8,32,25,.7)','stroke-width':1.2},g)});
+
+ var lab=E('g',{'class':'fl-lane'},gK);
+ ST.forEach(function(s){var vm=(s.v0+s.v1)/2,fs=(s.v1-s.v0)<30?9:10.5;
+  [['Контроль',s.v0,vm],['Біопрепарати',vm,s.v1]].forEach(function(l){var r=G.rc(0,l[1],800,l[2]);
+   if(vert){var cx=r.x+r.w/2,cy=r.y+r.h/2;
+    E('text',{x:cx,y:cy,dy:'.35em','text-anchor':'middle','class':'fl-lane-t',style:'font-size:'+fs+'px',transform:'rotate(-90 '+cx+' '+cy+')'},lab,l[0])}
+   else{E('text',{x:r.x+10,y:r.y+r.h/2,dy:'.35em','text-anchor':'start','class':'fl-lane-t',style:'font-size:'+fs+'px'},lab,l[0])}})});
+
+ var L=E('g',{'class':'fl-labs'},gK);
+ ST.forEach(function(s){var r=G.rc(0,s.v0,800,s.v1);
+  if(!vert){var cy=r.y+r.h/2,t=E('text',{x:G.ox-14,y:cy-2,'text-anchor':'end','font-size':13.5},L,s.l.join(' '));
+   E('text',{x:G.ox-14,y:cy+14,'text-anchor':'end','font-size':10.5,fill:'#a7b6ad',style:'fill:#a7b6ad'},L,s.ha+' · '+s.m)}
+  else{var cx=r.x+r.w/2,y=14;s.l.forEach(function(w){E('text',{x:cx,y:y,'text-anchor':'middle','font-size':12.5},L,w);y+=13});
+   E('text',{x:cx,y:y+1,'text-anchor':'middle','font-size':10.5,style:'fill:#a7b6ad'},L,s.ha)}});
+ var ru=E('g',{'class':'fl-ruler'},gK),mu='fill:#a7b6ad';
+ if(!vert){var x0=G.ox,y=22;E('line',{x1:x0,y1:y,x2:x0+800,y2:y,stroke:'rgba(244,240,230,.4)'},ru);[0,400,800].forEach(function(u){E('line',{x1:x0+u,y1:y-4,x2:x0+u,y2:y+4,stroke:'rgba(244,240,230,.4)'},ru)});
+  E('text',{x:x0+200,y:12,'text-anchor':'middle','font-size':10.5,style:mu},ru,'Яра пшениця');E('text',{x:x0+600,y:12,'text-anchor':'middle','font-size':10.5,style:mu},ru,'Ярий ячмінь');E('text',{x:x0+800,y:12,'text-anchor':'end','font-size':10.5,style:mu},ru,'800 м')}
+ else{var x=18;E('line',{x1:x,y1:G.oy,x2:x,y2:G.oy+496,stroke:'rgba(244,240,230,.4)'},ru);[0,400,800].forEach(function(u){var yy=G.oy+u*G.su;E('line',{x1:x-4,y1:yy,x2:x+4,y2:yy,stroke:'rgba(244,240,230,.4)'},ru)});
+  [[200,'Яра пшениця'],[600,'Ярий ячмінь']].forEach(function(a){var yy=G.oy+a[0]*G.su;E('text',{x:9,y:yy,'text-anchor':'middle','font-size':10,transform:'rotate(-90 9 '+yy+')',style:mu},ru,a[1])});
+  E('text',{x:24,y:G.H-4,'font-size':10,style:mu},ru,'Смуги (близько 800 м) показано скороченими')}
+
+ var dm=ST[1],sw=(dm.v1-dm.v0)/4,sub=E('g',{'class':'fl-sub'},gK);
+ SUB.forEach(function(s,i){var r=G.rc(400,dm.v0+i*sw,800,dm.v0+(i+1)*sw);
+  var g=E('g',{'class':'ss'+(s.bc?'':' nb'),'data-d':s.d,tabindex:0,role:'img','aria-label':s.d},sub);
+  R(g,r,{fill:s.f,stroke:'rgba(8,32,25,.8)','stroke-width':1});
+  var lt=s.l+' · 0,48 га',fs=10;
+  if(vert){var cx=r.x+r.w/2,cy=r.y+r.h/2;E('text',{x:cx,y:cy,dy:'.35em','text-anchor':'middle',style:'font-size:'+fs+'px',transform:'rotate(-90 '+cx+' '+cy+')'},g,lt)}
+  else{E('text',{x:r.x+r.w/2,y:r.y+r.h/2,dy:'.35em','text-anchor':'middle',style:'font-size:'+fs+'px'},g,lt)}});
+ var whole=G.rc(400,dm.v0,800,dm.v1);R(sub,whole,{'class':'ol'});
+ qa('.fl-strip,.ss',gK).forEach(bindDetail)}
+
+function buildM(G){clear(gM);var d=E('defs',{},gM);
+ var rp=E('pattern',{id:'aicflR',patternUnits:'userSpaceOnUse',width:8,height:5},d);E('line',{x1:0,y1:2,x2:8,y2:2,stroke:'rgba(236,226,176,.20)','stroke-width':1},rp);
+ var rg=E('radialGradient',{id:'aicflS'},d);E('stop',{offset:0,'stop-color':'rgba(18,10,4,.42)'},rg);E('stop',{offset:1,'stop-color':'rgba(18,10,4,0)'},rg);
+ var P=vert?{x:22,y:18,w:360,h:244}:{x:262,y:18,w:476,h:264},gap=9,w=P.w/2,h=P.h/2,x=P.x,y=P.y,W=P.w,H=P.h;
+ R(gM,{x:x-10,y:y-10,w:W+20,h:H+20},{fill:'rgba(232,169,62,.35)',stroke:'rgba(244,240,230,.35)','pointer-events':'none'});
+ var Q=[['Контроль','',['Контроль'],'#b8751b','Контроль · без обробки'],['Біопрепарати','Ecostern Detoxicant · Groundfix',['Біопрепарати'],'#486a53','Біопрепарати · Ecostern Detoxicant 1,5 л/га · Groundfix 5 л/га'],
+  ['Біовугілля','5 т/га',['Біовугілля'],'#516a5c','Біовугілля · 5 т/га'],['Біовугілля + біопрепарати','Обидва чинники',vert?['Біовугілля +','біопрепарати']:['Біовугілля + біопрепарати'],'#1b5a47','Біовугілля + біопрепарати · обидва чинники · комбінований варіант']];
+ Q.forEach(function(qd,i){var cx=i%2,cy=Math.floor(i/2),r={x:x+cx*(w+gap/2),y:y+cy*(h+gap/2),w:w-gap/2,h:h-gap/2};
+  var g=E('g',{'class':'fl-q',style:'--i:'+i,tabindex:0,role:'button','data-d':qd[4],'aria-label':qd[4]},gM);
+  R(g,r,{fill:qd[3],'class':'qb',rx:1.5});R(g,r,{fill:'url(#aicflR)'});
+  var ty=r.y+26;qd[2].forEach(function(t,k){E('text',{x:r.x+14,y:ty+k*17,'class':'qn'},g,t)});if(qd[1])E('text',{x:r.x+14,y:ty+qd[2].length*17+3,'class':'qs'},g,qd[1])});
+ [[.22,.30,60,34],[.74,.66,70,40],[.40,.88,54,26]].forEach(function(t){E('ellipse',{cx:x+W*t[0],cy:y+H*t[1],rx:t[2],ry:t[3],fill:'url(#aicflS)','pointer-events':'none'},gM)});
+ E('circle',{cx:x+W*.62,cy:y+H*.3,r:H*.08,fill:'none',stroke:'rgba(244,240,230,.16)','stroke-dasharray':'3 4','pointer-events':'none'},gM);
+ qa('.fl-q',gM).forEach(bindDetail)}
+
+function bindDetail(n){var t=n.getAttribute('data-d');
+ function on(){cap.textContent=t}function off(){cap.textContent=idleCap}
+ n.addEventListener('mouseenter',on);n.addEventListener('mouseleave',off);n.addEventListener('focus',on);n.addEventListener('blur',off);
+ n.addEventListener('click',function(e){e.stopPropagation();on()})}
+
+function render(){vert=mq.matches;var G=geom(vert);svg.classList.toggle('vert',vert);
+ svg.setAttribute('viewBox','0 0 '+G.W+' '+(site==='myk'?300:G.H));buildK(G);buildM(G);setText();placeLink()}
+function setText(){var k=site==='myk'?'myk':mode;idleCap=CAP[k];cap.textContent=idleCap;notes.innerHTML=NOTE[k];
+ var m=MEAS[site],ml=q('.aicfl-mlist');q('.aicfl-mlabel').textContent=m[0];ml.innerHTML='';m[1].forEach(function(s){var li=document.createElement('li');li.textContent=s;ml.appendChild(li)})}
+function setSite(s){site=s;root.setAttribute('data-site',s);qa('.aicfl-site').forEach(function(b){var on=b.getAttribute('data-site')===s;b.classList.toggle('is-on',on);b.setAttribute('aria-pressed',on)});
+ var G=geom(vert);svg.setAttribute('viewBox','0 0 '+G.W+' '+(s==='myk'?300:G.H));setText();setTimeout(placeLink,60)}
+function setMode(m){mode=m;root.setAttribute('data-mode',m);qa('.aicfl-modes button').forEach(function(b){var on=b.getAttribute('data-mode')===m;b.classList.toggle('is-on',on);b.setAttribute('aria-pressed',on)});setText()}
+qa('.aicfl-site').forEach(function(b){b.addEventListener('click',function(){setSite(b.getAttribute('data-site'))})});
+qa('.m-pin').forEach(function(p){p.addEventListener('click',function(){setSite(p.getAttribute('data-site'))});p.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();setSite(p.getAttribute('data-site'))}})});
+qa('.aicfl-modes button').forEach(function(b){b.addEventListener('click',function(){setMode(b.getAttribute('data-mode'))})});
+
+var link=q('.aicfl-link'),lp=q('path',link),ld=q('circle',link);
+function placeLink(){link.classList.remove('on');if(window.innerWidth<=900){return}
+ var st=q('.aicfl-stage').getBoundingClientRect(),mk=q('#aicfl-mk-'+site).getBoundingClientRect(),f=svg.getBoundingClientRect(),G=geom(vert);
+ var sx=mk.left+mk.width/2-st.left,sy=mk.top+mk.height/2-st.top,ex=f.left-st.left+(site==='myk'?(260-10)/G.W*f.width:2),ey=f.top-st.top+f.height*(site==='myk'?.5:(G.oy+G.sv*84)/G.H);
+ var dx=Math.max(40,(ex-sx)*.5);lp.setAttribute('d','M'+sx+','+sy+' C'+(sx+dx)+','+sy+' '+(ex-dx)+','+ey+' '+ex+','+ey);
+ var len=lp.getTotalLength();link.style.setProperty('--len',len);ld.setAttribute('cx',ex);ld.setAttribute('cy',ey);
+ void link.getBoundingClientRect();link.classList.add('on')}
+
+if(mq.addEventListener)mq.addEventListener('change',render);else mq.addListener(render);
+window.addEventListener('resize',function(){clearTimeout(root.__t);root.__t=setTimeout(placeLink,150)});
+render();
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){root.classList.add('in');setTimeout(placeLink,300);io.disconnect()}})},{threshold:.18});io.observe(root)}else{root.classList.add('in')}
+})();
+</script>
+
+<section class="sec" id="evidence"><div class="wrap">
+ <div class="head"><h2>Що показав сезон 2026 року</h2><p>Це результати конкретних польових дослідів, а не готовий рецепт для кожного господарства. Вони допоможуть вирішити, що саме варто перевірити у себе.</p></div>
+ <div class="res">
+  <article class="box half gold"><strong class="big">−53,7%</strong><h3>Менше пального з вітчизняним Mini-till</h3><p>Врожайність пшениці загалом залишилася на рівні традиційного обробітку.</p><div class="bars"><div class="bar"><span>Традиційний обробіток</span><span>89,0 л/га</span><i style="--w:100%"></i></div><div class="bar win"><span>Вітчизняний Mini-till</span><span>41,2 л/га</span><i style="--w:46.3%"></i></div></div></article>
+  <article class="box half mint"><strong class="big">+26,3%</strong><h3>Більше продуктивної вологи з біовугіллям</h3><p>У шарі ґрунту 0–40 см це додаткові 5,5 мм води в дуже посушливий сезон.</p><div class="bars"><div class="bar"><span>Контроль</span><span>20,9 мм</span><i style="--w:79.2%"></i></div><div class="bar win"><span>Біовугілля</span><span>26,4 мм</span><i style="--w:100%"></i></div></div></article>
+  <article class="box peach"><strong class="big">+7,9%</strong><h3>Врожайність ячменю з біовугіллям</h3><p>Бункерна врожайність у дослідному варіанті.</p><div class="bars"><div class="bar"><span>Контроль</span><span>4,83 т/га</span><i style="--w:87.5%"></i></div><div class="bar win"><span>Біовугілля</span><span>5,21 т/га</span><i style="--w:94.4%"></i></div></div></article>
+  <article class="box"><strong class="big">5,52<small>т/га</small></strong><h3>Найвищий урожай ячменю</h3><p>Біовугілля разом із біопрепаратами. Білок у зерні — 14,0% проти 11,2% на контролі.</p><p class="note">Дослід не мав повторностей, тож це попередній сигнал, а не статистично доведений ефект.</p></article>
+  <article class="box sage"><strong class="big">15,8%</strong><h3>Вологість ґрунту на пошкодженій війною ділянці</h3><p>Стільки було в серпні за поєднання біовугілля та біопрепаратів. Щільність ґрунту теж покращилася.</p><div class="bars"><div class="bar"><span>Вологість: контроль</span><span>11,4%</span><i style="--w:72%"></i></div><div class="bar win"><span>Вологість: поєднання</span><span>15,8%</span><i style="--w:100%"></i></div></div><p class="note">Щільність: 1,23 г/см³ проти 1,36 г/см³ на контролі.</p></article>
+  <article class="box full"><strong class="big">104 161<small>грн/га</small></strong><h3>Орієнтовна вартість відновлення пошкодженого війною ґрунту</h3><p>Це прямі витрати на випробуваний комплексний підхід. З них 100 000 грн припадає на біовугілля, а 4 161 грн — на препарати та польові роботи. Сума не охоплює обов’язкових лабораторних досліджень (орієнтовно 7 000–15 000 грн за змішану пробу), сівби покривних культур і гуманітарного розмінування.</p></article>
  </div>
- <div class="evidence-grid">
-  <div class="evidence-video"><video autoplay muted loop playsinline preload="metadata"><source src="field-motion-2.mp4" type="video/mp4"></video><div class="caption">Польові випробування · Київщина · 2026</div></div>
-  <div class="result-stack">
-   <div class="result"><strong>−53,7%</strong><div><h3>менше пального</h3><p>Вітчизняний Mini-till знизив використання пального з 89,0 до 41,2 л/га порівняно з традиційною технологією.</p></div></div>
-   <div class="result"><strong>+₴3 404</strong><div><h3>чистого ефекту з гектара</h3><p>У випробуванні Mini-till економія виробничих витрат перекрила невелику різницю у врожайності пшениці.</p></div></div>
-   <div class="result"><strong>+26,3%</strong><div><h3>продуктивної вологи</h3><p>На ділянці з біочаром запаси продуктивної вологи у шарі 0–40 см зросли з 20,9 до 26,4 мм.</p></div></div>
-  </div>
+</div></section>
+
+<section class="sec" id="economics"><div class="wrap">
+ <div class="head"><h2>Головна вигода&nbsp;— менші витрати</h2><p>У сезоні 2026 року мінімальний обробіток не дав різкого приросту врожаю. Зате він здешевив пальне, роботу техніки та працю, тож прибуток з гектара зріс навіть за дещо нижчої врожайності.</p></div>
+ <div class="res">
+  <article class="box half"><h3>Виробничі витрати на яру пшеницю</h3><p>Гривень на гектар</p><div class="bars"><div class="bar"><span>Традиційна оранка</span><span>29 675</span><i style="--w:100%"></i></div><div class="bar win"><span>Вітчизняний Mini-till</span><span>25 851</span><i style="--w:87.1%"></i></div><div class="bar win"><span>Імпортний Mini-till</span><span>26 232</span><i style="--w:88.4%"></i></div><div class="bar win"><span>Strip-till</span><span>26 442</span><i style="--w:89.1%"></i></div></div></article>
+  <article class="box half gold"><strong class="big">3 824<small>грн/га</small></strong><h3>Звідки взялася економія</h3><p>Вітчизняний Mini-till порівняно з традиційною оранкою.</p><div class="bars"><div class="bar win"><span>Пальне</span><span>3 012 грн</span><i style="--w:100%"></i></div><div class="bar win"><span>Техніка</span><span>686 грн</span><i style="--w:22.8%"></i></div><div class="bar win"><span>Праця</span><span>126 грн</span><i style="--w:4.2%"></i></div></div></article>
+  <article class="box full"><h3>На скільки більше прибутку з гектара</h3><p>Порівняно з традиційною оранкою, з урахуванням різниці у врожайності.</p><div class="split">
+   <div><strong>+3 404 грн</strong><span>Яра пшениця, вітчизняний Mini-till: прибуток зріс із 3 925 до 7 329 грн/га</span></div>
+   <div><strong>+3 365 грн</strong><span>Ярий ячмінь, вітчизняний Mini-till: прибуток зріс із 2 220 до 5 585 грн/га</span></div>
+   <div><strong>+2 933 грн</strong><span>Ярий ячмінь, Strip-till: врожайність майже та сама, а витрати нижчі</span></div>
+  </div><p class="note">Запас міцності: щоб перекрити вищі витрати, традиційна оранка мала б дати приблизно на 0,55 т/га більше пшениці (за ціною зерна, прийнятою в дослідженні).</p></article>
  </div>
- <div class="guide-band">
-  <div><h3>Заберіть результати з собою.</h3><p>Український посібник пояснює мінімальний обробіток, біопрепарати, біочар і відновлення пошкоджених війною ґрунтів та дає алгоритм, як безпечно випробувати практику у власному господарстві.</p></div>
+</div></section>
+
+<section class="sec" aria-label="Відео з поля"><div class="wrap">
+ <div class="head"><h2>Сезон у полі</h2><p>Стежили за посівами від сходів до жнив, щоб бачити, що стоїть за кожною цифрою.</p></div>
+ <div class="films">
+  <figure class="film"><video autoplay muted loop playsinline preload="metadata"><source src="field-motion-2.mp4" type="video/mp4"></video><figcaption>Дослідницьке · 2026</figcaption></figure>
+  <figure class="film"><video autoplay muted loop playsinline preload="metadata"><source src="field-motion-4.mp4" type="video/mp4"></video><figcaption>Повна стиглість</figcaption></figure>
+  <figure class="film"><video autoplay muted loop playsinline preload="metadata"><source src="field-motion-7.mp4" type="video/mp4"></video><figcaption>Жнива</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="sec" id="film"><div class="wrap"><div class="climate">
+ <div><h2>Стійке землеробство&nbsp;— справа не лише фермерів</h2><p>Зміна клімату та продовольча безпека дедалі частіше визначають державну й міжнародну політику. Важливо, щоб ці пріоритети перетворювалися на реальні зміни в полі.</p></div>
+ <div class="screen"><video id="mainFilm" autoplay muted loop playsinline preload="metadata"><source src="sanna-marin.mp4" type="video/mp4"></video><button class="sound" id="soundToggle" type="button">Увімкнути звук 🔊</button></div>
+</div></div></section>
+
+<section class="sec" id="guide"><div class="wrap">
+ <div class="guide-band solo">
+  <div><h3>Посібник фермера</h3><p>Про мінімальний обробіток, біопрепарати, біовугілля та відновлення пошкоджених війною ґрунтів. А також про те, як безпечно випробувати нову практику у власному господарстві.</p></div>
   <a class="guide-download" href="Farmer-Guide-UA.pdf" download>Завантажити посібник PDF ↓</a>
  </div>
- <p class="evidence-note">Результати відображають умови конкретних польових випробувань 2026 року. Перед масштабуванням практики варто перевірити її на обмеженій площі у власних ґрунтово-кліматичних умовах.</p>
-</section>
-<section class="how"><div class="how-inner"><h2>Від вибору сесії до реєстрації за хвилину.</h2><div class="steps">
- <div class="step"><div class="step-num">01</div><h3>Оберіть сесію</h3><p>Знайдіть тему, регіон і формат, які відповідають потребам вашого господарства.</p></div>
- <div class="step"><div class="step-num">02</div><h3>Зареєструйтеся</h3><p>Коротка Google-форма збере контактні дані та зафіксує обраний тренінг.</p></div>
- <div class="step"><div class="step-num">03</div><h3>Отримайте деталі</h3><p>Організатори використовують реєстраційні дані для комунікації щодо участі та логістики.</p></div>
-</div></div></section>
+</div></section>
+
+<section class="how lp-how"><div class="how-inner"><h2>Приходьте на тренінг</h2>
+ <p>Практичні заняття про те, як застосувати результати досліджень у своєму господарстві.</p>
+ <div class="steps">
+  <div class="step"><div class="step-num">01</div><h3>Оберіть сесію</h3><p>Мінімальний обробіток, біопрепарати, біовугілля або відновлення ґрунтів.</p></div>
+  <div class="step"><div class="step-num">02</div><h3>Зареєструйтеся</h3><p>Заповніть коротку Google-форму на обрану сесію.</p></div>
+  <div class="step"><div class="step-num">03</div><h3>Застосуйте в господарстві</h3><p>Почніть із невеликої площі та порівняйте з контролем.</p></div>
+ </div>
+ <a class="primary-cta" href="pro-proiekt/">Перейти до тренінгів <span>↗</span></a>
+</div></section>
 <section class="partners partners-v7" aria-label="Партнери">
  <div class="partners-title">Партнери</div>
  <div class="partner-grid">
@@ -329,68 +748,8 @@ body{overflow-x:clip;max-width:100%;position:relative}
  </div>
 </section>
 </main>
-<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-box"><button class="close" id="close" aria-label="Закрити">×</button><div class="modal-label">Реєстрація на тренінг</div><h2 id="modalTitle">Ваш вибір</h2><div class="selected" id="selected"></div><p>Після натискання відкриється форма реєстрації Google. Обраний тренінг показано вище, щоб ви могли легко вказати його у формі.</p><a class="go" id="go" href="#" target="_blank" rel="noopener">Перейти до реєстрації →</a><p class="setup">Форма реєстрації відкриється в новій вкладці.</p></div></div>
-<footer class="footer"><strong><img src="logo-transparent.svg" alt="" width="42" height="42"> Agricultural Innovation Centre · Ukraine</strong><span class="footer-support">Діяльність Аграрного інноваційного центру здійснюється Інститутом Тоні Блера в Україні за фінансової підтримки Minderoo Foundation та спрямована на реалізацію цілей Стратегії розвитку сільського господарства та сільських територій України до 2030 року.</span><div class="footer-contact"><span>Якщо у вас є пропозиції, ідеї чи запитання, пишіть нам:</span><a href="mailto:agriinnovation.ua@gmail.com">agriinnovation.ua@gmail.com</a></div></footer>
+<footer class="footer"><strong><img src="logo-transparent.svg" alt="" width="42" height="42"> Agricultural Innovation Centre · Ukraine</strong><span class="footer-support">Діяльність Аграрного інноваційного центру здійснюється Інститутом Тоні Блера в Україні за фінансової підтримки Minderoo Foundation та спрямована на реалізацію цілей Стратегії розвитку сільського господарства та сільських територій України до 2030 року.</span><div class="footer-contact"><span>Якщо у вас є пропозиції, ідеї чи запитання, пишіть нам:</span><a href="mailto:agriinnovation.ua@gmail.com">agriinnovation.ua@gmail.com</a></div><span class="tbi"><img src="TBI-Logo-White.png" alt="Інститут Тоні Блера за глобальні зміни"></span></footer>
 <script>
-(()=>{
-const GOOGLE_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSdAVjFRlQ8JA7FgM9n8Jhijz8VhJeSxZLvOhEXlzQ1a25NpLQ/viewform";
-const TRAINING_ENTRY_ID = "";
-const sessions=[
-["22 Oct 2026","22 жовтня","bio","online","kyiv","Біопрепарати","УкрНДІПВТ ім. Л. Погорілого","Онлайн · Київщина",false,false],
-["23 Oct 2026","23 жовтня","restore","online","mykolaiv","Відновлення ґрунтів після бойових дій","МНАУ","Онлайн · Миколаївщина",false,false],
-["28 Oct 2026","28 жовтня","restore","person","mykolaiv","Відновлення ґрунтів після бойових дій","МНАУ","Миколаївщина",true,false],
-["28 Oct 2026","28 жовтня","restore","person","mykolaiv","Відновлення ґрунтів після бойових дій","МНАУ","Миколаївщина",false,false],
-["05 Nov 2026","5 листопада","tillage","online","kyiv","Мінімальний обробіток ґрунту: практичні рішення","УкрНДІПВТ ім. Л. Погорілого","Київщина",false,false],
-["17 Nov 2026","17 листопада","tillage","person","kharkiv","Мінімальний обробіток ґрунту","УкрНДІПВТ ім. Л. Погорілого","Харківщина",true,false],
-["17 Nov 2026","17 листопада","restore","online","dnipro","Відновлення ґрунтів після бойових дій","МНАУ","Онлайн · Дніпропетровщина",true,false],
-["18 Nov 2026","18 листопада","tillage","person","sumy chernihiv","Мінімальний обробіток ґрунту","УкрНДІПВТ ім. Л. Погорілого","Сумщина та Чернігівщина",true,false],
-["25 Nov 2026","25 листопада","restore","online","mykolaiv","Відновлення ґрунтів після бойових дій","МНАУ","Онлайн · Миколаївщина",true,false],
-["27 Nov 2026","27 листопада","restore","person","kyiv","Відновлення ґрунтів після бойових дій","УкрНДІПВТ ім. Л. Погорілого","Київщина",false,false],
-["01 Dec 2026","1 грудня","restore","person","kharkiv","Відновлення ґрунтів після бойових дій","УкрНДІПВТ ім. Л. Погорілого","Харківщина",true,false],
-["02 Dec 2026","2 грудня","bio","person","mykolaiv","Біопрепарати","МНАУ","Миколаївщина",true,false],
-["04 Dec 2026","4 грудня","restore","person","sumy chernihiv","Відновлення ґрунтів після бойових дій","УкрНДІПВТ ім. Л. Погорілого","Сумщина та Чернігівщина",true,false],
-["07 Dec 2026","7 грудня","bio","online","kyiv","Біопрепарати","УкрНДІПВТ ім. Л. Погорілого","Онлайн · вся Україна",true,false],
-["09 Dec 2026","9 грудня","biochar","online","dnipro","Біочар","МНАУ","Онлайн · Дніпропетровщина",true,false],
-["14 Dec 2026","14 грудня","biochar","online","kyiv","Біочар","УкрНДІПВТ ім. Л. Погорілого","Онлайн · вся Україна",true,false],
-["17 Dec 2026","17 грудня","bio","online","dnipro","Біопрепарати","МНАУ","Онлайн · Дніпропетровщина",false,false],
-["12 Jan 2027","12 січня","tillage","online","kyiv","Мінімальний обробіток ґрунту","УкрНДІПВТ ім. Л. Погорілого","Онлайн · вся Україна",true,false],
-["18 Jan 2027","18 січня","restore","online","mykolaiv","Відновлення ґрунтів після бойових дій","МНАУ","Онлайн · Миколаївщина",false,false],
-["26 Jan 2027","26 січня","biochar","person","mykolaiv","Біочар","МНАУ","Миколаївщина",false,false]
-];
-const months={Oct:'Жовтень',Nov:'Листопад',Dec:'Грудень',Jan:'Січень'};
-const calendar=document.querySelector('#calendar'),empty=document.querySelector('#empty'),count=document.querySelector('#count');
-const hypeByTopic={
- 'tillage':{k:'Що показало наше поле',stat:'до −53,7% пального',copy:'Mini-till скоротив витрати пального з 89,0 до 41,2 л/га. На тренінгу розберемо, звідки береться економія і як безпечно протестувати технологію на своєму полі.'},
- 'bio':{k:'Що показало наше поле',stat:'+0,21–0,39 т/га',copy:'Такий приріст урожайності дали біопрепарати у випробуванні. Розберемо, коли вони окупаються, як правильно вносити їх і як поставити контроль.'},
- 'biochar':{k:'Що показало наше поле',stat:'+26,3% продуктивної вологи',copy:'На ділянці з біочаром запаси продуктивної вологи зросли з 20,9 до 26,4 мм. Покажемо, де біочар має сенс, як його тестувати і чому це довгострокова інвестиція.'},
- 'restore':{k:'Що показало наше поле',stat:'Відновлення потребує діагностики',copy:'Після розмінування ґрунт не завжди готовий до сівби. Випробування показало перспективність комбінованого підходу, але рішення слід приймати після аналізу конкретної ділянки.'}
-};
-
-const hypeBySession={
- '22 Oct 2026|Біопрепарати|УкрНДІПВТ ім. Л. Погорілого':{k:'Результат досліду · 2026',stat:'+0,21–0,39 т/га',copy:'У випробуваннях біопрепарати підвищили бункерну врожайність пшениці та ячменю. Ефект залежав від культури й системи обробітку.'},
- '23 Oct 2026|Відновлення ґрунтів після бойових дій|МНАУ':{k:'Дослід на Миколаївщині',stat:'15,8% вологи',copy:'На пошкодженій ділянці комбінований варіант мав 15,8% вологості проти 11,4% на контролі наприкінці літа.'},
- '05 Nov 2026|Мінімальний обробіток ґрунту: практичні рішення|УкрНДІПВТ ім. Л. Погорілого':{k:'Викиди від пального',stat:'−126,2 кг CO₂/га',copy:'Розрахункові прямі викиди від дизеля за вітчизняного Mini-till були нижчими, ніж за традиційного обробітку.'},
- '17 Nov 2026|Мінімальний обробіток ґрунту|УкрНДІПВТ ім. Л. Погорілого':{k:'Економія ресурсів',stat:'41,2 л/га',copy:'Саме стільки пального витрачав вітчизняний Mini-till проти 89,0 л/га за традиційної технології.'},
- '18 Nov 2026|Мінімальний обробіток ґрунту|УкрНДІПВТ ім. Л. Погорілого':{k:'Менше проходів техніки',stat:'−45,8–53,7%',copy:'Такий діапазон скорочення витрат пального показали ґрунтоощадні технології у випробуваннях 2026 року.'},
- '09 Dec 2026|Біочар|МНАУ':{k:'Результат досліду · 2026',stat:'+0,38 т/га',copy:'На ділянці Mini-till із біочаром бункерна врожайність ячменю зросла з 4,83 до 5,21 т/га. Враховуйте високу вартість внесення.'},
- '14 Dec 2026|Мінімальний обробіток ґрунту|УкрНДІПВТ ім. Л. Погорілого':{k:'Викиди від пального',stat:'−126,2 кг CO₂/га',copy:'Розрахункові прямі викиди від дизеля за вітчизняного Mini-till були нижчими, ніж за традиційного обробітку.'},
- '17 Dec 2026|Біопрепарати|МНАУ':{k:'Якість зерна',stat:'14,1% → 15,3%',copy:'На ділянці вітчизняного Mini-till вміст білка у пшениці зріс після застосування біопрепаратів.'},
- '12 Jan 2027|Мінімальний обробіток ґрунту|УкрНДІПВТ ім. Л. Погорілого':{k:'Точність сівби',stat:'2,3% відхилення',copy:'Таку похибку норми висіву показала сівалка СЗМ-4 «Ніка» під час випробувань.'},
- '26 Jan 2027|Біочар|МНАУ':{k:'Результат досліду · 2026',stat:'+26,3% вологи',copy:'У випробуванні з біочаром запас продуктивної вологи в шарі 0–40 см був вищим за контроль.'},
- '28 Oct 2026|Відновлення ґрунтів після бойових дій|МНАУ':{k:'Відновлення після розмінування',stat:'Розмінування — лише початок',copy:'Навіть після усунення вибухонебезпечних предметів ґрунт може залишатися ущільненим або забрудненим. Потрібні аналізи й добір способу відновлення під конкретну ділянку.'},
- '01 Dec 2026|Відновлення ґрунтів після бойових дій|УкрНДІПВТ ім. Л. Погорілого':{k:'Вартість відновлення',stat:'104 161 грн/га',copy:'Орієнтовні прямі витрати на досліджений комбінований метод рекультивації. Без розмінування, лабораторних аналізів і посіву сидератів. Це сценарій, а не універсальна ціна.'},
- '04 Dec 2026|Відновлення ґрунтів після бойових дій|УкрНДІПВТ ім. Л. Погорілого':{k:'Польові вимірювання',stat:'Менше ущільнення',copy:'У комбінованому варіанті щільність ґрунту знизилася з 1,31 до 1,23 г/см³, тоді як на контролі зросла до 1,36 г/см³. Результат одного дослідного сезону.'},
- '17 Nov 2026|Відновлення ґрунтів після бойових дій|МНАУ':{k:'Дослід на пошкодженому полі',stat:'Волога зберігалася краще',copy:'Наприкінці літа комбінований варіант з біочаром і біопрепаратами мав 15,8% вологості верхнього шару проти 11,4% на контролі. Вимірювання попередні.'},
- '25 Nov 2026|Відновлення ґрунтів після бойових дій|МНАУ':{k:'Перед відновленням ґрунту',stat:'Спочатку аналіз',copy:'Після розмінування важливо перевірити ґрунт на забруднення й визначити його стан: однакові заходи не підходять кожній ділянці.'},
- '27 Nov 2026|Відновлення ґрунтів після бойових дій|УкрНДІПВТ ім. Л. Погорілого':{k:'Економіка рекультивації',stat:'Біочар — головна стаття витрат',copy:'У розрахунку комбінованого методу на біочар припадає 100 000 із 104 161 грн/га прямих витрат. Доцільність такого варіанту потребує окремої оцінки.'},
- '08 Dec 2026|Відновлення ґрунтів після бойових дій|УкрНДІПВТ ім. Л. Погорілого':{k:'Вимірювання у полі',stat:'1,23 проти 1,36 г/см³',copy:'У кінці спостережень щільність ґрунту в комбінованому варіанті була нижчою, ніж на контрольній ділянці. Показник вимірювали в шарі 0–50 см.'},
- '18 Jan 2027|Відновлення ґрунтів після бойових дій|МНАУ':{k:'Практика відновлення',stat:'Немає єдиного рецепта',copy:'Польові дані показують перспективність поєднання біочару й біопрепаратів, але вибір технології залежить від аналізу ґрунту, ризиків забруднення та витрат.'}
-};
-const REC={"22 Oct 2026":"https://www.youtube.com/watch?v=OWEK_8HvlIc&t=862s","05 Nov 2026":"https://www.youtube.com/watch?v=Aq2mc0Vexkw","17 Nov 2026|kharkiv":"https://www.youtube.com/watch?v=U54f0nwkJVQ","18 Nov 2026|sumy chernihiv":"https://www.youtube.com/watch?v=O9FkQt-qSlA","27 Nov 2026":"https://www.youtube.com/watch?v=SB9d8pE8cSQ","01 Dec 2026":"https://youtu.be/LAE4HjGfa5k","04 Dec 2026":"https://www.youtube.com/watch?v=_bzr15JL1rk","07 Dec 2026":"https://www.youtube.com/watch?v=stEDI51c4fU","14 Dec 2026":"https://www.youtube.com/watch?v=wUqe3L9j5xI"};
-const recOf=s=>REC[s[0]+"|"+s[4]]||REC[s[0]];
-function render(){const t=document.querySelector('#topic').value,f=document.querySelector('#format').value,r=document.querySelector('#region').value;const filtered=sessions.filter(s=>(t==='all'||s[2]===t)&&(f==='all'||s[3]===f)&&(r==='all'||s[4].split(' ').includes(r)));calendar.innerHTML='';count.textContent=`Знайдено: ${filtered.length}`;empty.style.display=filtered.length?'none':'block';const groups={};filtered.forEach(s=>{const m=s[0].split(' ')[1];(groups[m]??=[]).push(s)});Object.keys(months).forEach(m=>{if(!groups[m])return;const sec=document.createElement('section');sec.className='month';sec.innerHTML=`<div class="month-head"><div class="month-name">${months[m]}</div><div class="month-count">${groups[m].length} сесій</div></div><div class="sessions"></div>`;const wrap=sec.querySelector('.sessions');groups[m].forEach(s=>{const card=document.createElement('article');card.className='card';const dm=s[0].split(' '),past=new Date(+dm[2],{Oct:9,Nov:10,Dec:11,Jan:0}[dm[1]],+dm[0])<new Date(new Date().setHours(0,0,0,0)),soon=({Oct:10,Nov:11,Dec:12,Jan:13}[dm[1]]*100+(+dm[0]))>1105;const format=s[3]==='online'?'Онлайн':(s[7].includes('гібридно')||s[6].startsWith('УкрНДІПВТ'))?'Гібридно':'Очно';const h=hypeBySession[s[0]+"|"+s[5]+"|"+s[6]]||hypeByTopic[s[2]]||hypeByTopic.tillage;card.innerHTML=`<div class="date">${s[1]}</div><h3>${s[5]}</h3><div class="meta">${s[7]}<div class="partner">${s[6]}</div>${s[8]?'<div class="wfp">За підтримки WFP</div>':''}</div><div class="hype"><div class="hype-inner"><div class="hype-rule"></div><div class="hype-kicker">${h.k}</div><div class="hype-stat">${h.stat}</div><div class="hype-copy">${h.copy}</div></div></div>${recOf(s)?'<a class="recording-link" href="'+recOf(s)+'" target="_blank" rel="noopener noreferrer">Дивитися запис ↗</a>':''}<button class="card-toggle" type="button" aria-expanded="false">Чому варто прийти ↓</button><div class="bottom"><span class="format">${format}</span>${past||recOf(s)?'':'<button class="register" type="button">Зареєструватися ↗</button>'}</div>`;const toggle=card.querySelector('.card-toggle');toggle.addEventListener('click',()=>{const on=card.classList.toggle('expanded');toggle.setAttribute('aria-expanded',String(on));toggle.textContent=on?'Згорнути ↑':'Чому варто прийти ↓'});const rb=card.querySelector('button.register');if(rb)rb.addEventListener('click',()=>openModal(s));wrap.appendChild(card)});calendar.appendChild(sec)});}
-function openModal(s){document.querySelector('#selected').innerHTML=`<strong>${s[1]} · ${s[5]}</strong><br>${s[6]} · ${s[7]}`;const go=document.querySelector('#go');if(GOOGLE_FORM_URL){let url=GOOGLE_FORM_URL;if(TRAINING_ENTRY_ID){const join=url.includes('?')?'&':'?';url+=join+encodeURIComponent(TRAINING_ENTRY_ID)+'='+encodeURIComponent(`${s[1]} · ${s[5]} · ${s[7]}`)}go.href=url;go.onclick=null;}else{go.href='#';go.onclick=e=>{e.preventDefault();alert('Сторінка готова. Додайте URL Google Form у змінну GOOGLE_FORM_URL у коді, щоб активувати реєстрацію.');};}document.querySelector('#modal').classList.add('open');}
-['topic','format','region'].forEach(id=>document.querySelector('#'+id).addEventListener('change',render));document.querySelector('#close').addEventListener('click',()=>document.querySelector('#modal').classList.remove('open'));document.querySelector('#modal').addEventListener('click',e=>{if(e.target.id==='modal')e.currentTarget.classList.remove('open')});document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelector('#modal').classList.remove('open')});render();
-})();
+(()=>{const v=document.getElementById('mainFilm'),b=document.getElementById('soundToggle');b.addEventListener('click',()=>{v.muted=!v.muted;b.textContent=v.muted?'Увімкнути звук 🔊':'Вимкнути звук 🔇';if(v.paused)v.play().catch(()=>{})})})();
 </script>
 </body></html>
